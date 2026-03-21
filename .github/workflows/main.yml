@@ -1,13 +1,14 @@
-name: first workflow
+name: First Workflow
 
-on: 
+on:
   push:
-   branches:
-    - main
+    branches:
+      - main
+
 jobs:
   example-job:
-   runs-on: ubuntu-latest
-   steps:
-     - name: print a message 
-     run: echo "welcome to first workflow from github action"
-  
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print first workflow from GitHub Actions
+        run: echo "First workflow from GitHub Actions"
