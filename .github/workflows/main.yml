@@ -12,3 +12,11 @@ jobs:
     steps:
       - name: Print first workflow from GitHub Actions
         run: echo "First workflow from GitHub Actions"
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4.2.2
+
+      - name: List Repository Files
+        run: ls -la
+        
+        
